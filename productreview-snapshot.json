@@ -1,39 +1,39 @@
 {
   "aldi-mobile": {
     "rating": 1.9,
-    "reviews": 2328
+    "reviews": 2356
   },
   "amaysim": {
     "rating": 2.9,
-    "reviews": 3549
+    "reviews": 3553
   },
   "boost-mobile": {
     "rating": 1.9,
-    "reviews": 1712
+    "reviews": 1714
   },
   "coles-mobile": {
-    "rating": 2.4,
-    "reviews": 455
+    "rating": 2.6,
+    "reviews": 477
   },
   "everyday-mobile-from-woolworths": {
     "rating": 2.0,
-    "reviews": 1341
+    "reviews": 1342
   },
   "kogan-mobile": {
     "rating": 4.0,
-    "reviews": 3303
+    "reviews": 3330
   },
   "lebara-mobile": {
     "rating": 2.0,
-    "reviews": 782
+    "reviews": 784
   },
   "lycamobile": {
     "rating": 2.1,
-    "reviews": 1742
+    "reviews": 1767
   },
   "onepass-mobile": {
-    "rating": 1.9,
-    "reviews": 400
+    "rating": 2.1,
+    "reviews": 419
   },
   "telechoice-mobile": {
     "rating": 2.2,
@@ -41,14 +41,14 @@
   },
   "telstra-1": {
     "rating": 1.4,
-    "reviews": 3419
+    "reviews": 3427
   },
   "vodafone": {
     "rating": 1.5,
-    "reviews": 3532
+    "reviews": 3540
   },
   "yes-optus-mobile": {
     "rating": 1.3,
-    "reviews": 5289
+    "reviews": 5298
   }
 }
